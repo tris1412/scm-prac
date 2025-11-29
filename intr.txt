@@ -1,2 +1,4 @@
 hell,this is trisha
 studying devops
+my hobbies:
+read,code,sing
